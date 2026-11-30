@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Liam and Grace//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:day@liamandgrace
+DTSTAMP:20261130T000000Z
+DTSTART:20271009T123000Z
+DTEND:20271009T220000Z
+SUMMARY:Liam & Grace’s wedding
+LOCATION:Old Marylebone Town Hall\, 97-113 Marylebone Rd\, London NW1 5PT
+DESCRIPTION:Ceremony 13:30 at the Old Marylebone Town Hall\, then The Royal Oak\, 74–76 York St\, W1H 1QN\, until last orders at 23:00. Black tie.
+END:VEVENT
+END:VCALENDAR

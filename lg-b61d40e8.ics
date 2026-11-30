@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Liam and Grace//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evening@liamandgrace
+DTSTAMP:20261130T000000Z
+DTSTART:20271009T183000Z
+DTEND:20271009T220000Z
+SUMMARY:Liam & Grace’s wedding
+LOCATION:The Royal Oak\, 74-76 York St\, London W1H 1QN
+DESCRIPTION:Wedding reception and dancing from 19:30 until last orders at 23:00. Black tie.
+END:VEVENT
+END:VCALENDAR
